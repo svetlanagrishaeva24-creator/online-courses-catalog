@@ -1,6 +1,11 @@
 Online Courses Catalog
 Карточный каталог онлайн-курсов с живым поиском и фильтрацией.
 
+Ссылки
+
+- **Демо:** https://online-courses-catalog-iota.vercel.app
+- **GitHub:** https://github.com/svetlanagrishaeva24-creator/online-courses-catalog
+
 Стек
 - HTML5 (семантика, ARIA)
 - SCSS → CSS (БЭМ-методология)
