@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Online Courses</title>
+
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body class="page">
+<div class="container">
+    <header class="header">
+        <h2 class="header__subtitle">ENJOY YOUR STUDYING!</h2>
+        <h1 class="header__title">Our online courses</h1>
+    </header>
+
+    <div class="dots">
+        <img src="static/images/Group.png" alt="Dots">
+    </div>
+
+    <div class="controls">
+            <nav class="filters" aria-label="Course categories">
+                <button class="filters__item filters__item--active" data-category="all">
+                    <span class="filters__label">All</span>
+                    <span class="filters__count">17</span>
+                </button>
+                <button class="filters__item" data-category="marketing">
+                    <span class="filters__label">Marketing</span>
+                    <span class="filters__count">4</span>
+                </button>
+                <button class="filters__item" data-category="management">
+                    <span class="filters__label">Management</span>
+                    <span class="filters__count">3</span>
+                </button>
+                <button class="filters__item" data-category="hr">
+                    <span class="filters__label">HR & Recruiting</span>
+                    <span class="filters__count">5</span>
+                </button>
+                <button class="filters__item" data-category="design">
+                    <span class="filters__label">Design</span>
+                    <span class="filters__count">2</span>
+                </button>
+                <button class="filters__item" data-category="development">
+                    <span class="filters__label">Development</span>
+                    <span class="filters__count">3</span>
+                </button>
+            </nav>
+
+            <div class="search">
+                <input
+                        type="text"
+                        class="search__input"
+                        placeholder="Search course..."
+                        aria-label="Search courses"
+                >
+                <img src="static/images/vector.png" alt="Vector">
+            </div>
+    </div>
+
+    <section class="courses" aria-live="polite">
+        <div class="shapes">
+            <img src="static/images/shapes.png" alt="Shapes">
+        </div>
+        <div class="shapes__2">
+            <img src="static/images/shapes_2.png" alt="Shapes">
+        </div>
+        <div class="container__courses" id="courses">
+            <article class="card" data-id="1">
+                <div class="card__image-wrapper">
+                    <img
+                            class="card__image"
+                            src="static/images/course_1.png"
+                            alt="The Ultimate Google Ads Training Course"
+                            loading="lazy"
+                    >
+                </div>
+                <div class="card__content">
+                    <span class="card__badge card__badge--marketing">Marketing</span>
+                    <h3 class="card__title">The Ultimate Google Ads Training Course</h3>
+                    <div class="card__footer">
+                        <span class="card__price">$100</span>
+                        <span class="card__divider">|</span>
+                        <span class="card__instructor">by Jerome Bell</span>
+                    </div>
+                </div>
+            </article>
+            <article class="card" data-id="2">
+                <div class="card__image-wrapper">
+                    <img
+                            class="card__image"
+                            src="static/images/course_2.jpg"
+                            alt="The Ultimate Google Ads Training Course"
+                            loading="lazy"
+                    >
+                </div>
+                <div class="card__content">
+                    <span class="card__badge card__badge--management">Management</span>
+                    <h3 class="card__title">Product Management Fundamentals</h3>
+                    <div class="card__footer">
+                        <span class="card__price">$480</span>
+                        <span class="card__divider">|</span>
+                        <span class="card__instructor">by Marvin McKinney</span>
+                    </div>
+                </div>
+            </article>
+            <article class="card" data-id="3">
+                <div class="card__image-wrapper">
+                    <img
+                            class="card__image"
+                            src="static/images/course_3.jpg"
+                            alt="The Ultimate Google Ads Training Course"
+                            loading="lazy"
+                    >
+                </div>
+                <div class="card__content">
+                    <span class="card__badge card__badge--hr">HR & Recruiting</span>
+                    <h3 class="card__title">HR Management and Analytics</h3>
+                    <div class="card__footer">
+                        <span class="card__price">$200</span>
+                        <span class="card__divider">|</span>
+                        <span class="card__instructor">by Leslie Alexander Li</span>
+                    </div>
+                </div>
+            </article>
+            <article class="card" data-id="4">
+                <div class="card__image-wrapper">
+                    <img
+                            class="card__image"
+                            src="static/images/course_4.jpg"
+                            alt="The Ultimate Google Ads Training Course"
+                            loading="lazy"
+                    >
+                </div>
+                <div class="card__content">
+                    <span class="card__badge card__badge--marketing">Marketing</span>
+                    <h3 class="card__title">Brand Management & PR Communications</h3>
+                    <div class="card__footer">
+                        <span class="card__price">$530</span>
+                        <span class="card__divider">|</span>
+                        <span class="card__instructor">by Kristin Watson</span>
+                    </div>
+                </div>
+            </article>
+            <article class="card" data-id="5">
+                <div class="card__image-wrapper">
+                    <img
+                            class="card__image"
+                            src="static/images/course_5.jpg"
+                            alt="The Ultimate Google Ads Training Course"
+                            loading="lazy"
+                    >
+                </div>
+                <div class="card__content">
+                    <span class="card__badge card__badge--design">Design</span>
+                    <h3 class="card__title">Graphic Design Basic</h3>
+                    <div class="card__footer">
+                        <span class="card__price">$500</span>
+                        <span class="card__divider">|</span>
+                        <span class="card__instructor">by Guy Hawkins</span>
+                    </div>
+                </div>
+            </article>
+            <article class="card" data-id="6">
+                <div class="card__image-wrapper">
+                    <img
+                            class="card__image"
+                            src="static/images/course_6.jpg"
+                            alt="The Ultimate Google Ads Training Course"
+                            loading="lazy"
+                    >
+                </div>
+                <div class="card__content">
+                    <span class="card__badge card__badge--management">Management</span>
+                    <h3 class="card__title">Business Development Management</h3>
+                    <div class="card__footer">
+                        <span class="card__price">$400</span>
+                        <span class="card__divider">|</span>
+                        <span class="card__instructor">by Dianne Russell</span>
+                    </div>
+                </div>
+            </article>
+            <article class="card" data-id="7">
+                <div class="card__image-wrapper">
+                    <img
+                            class="card__image"
+                            src="static/images/course_7.jpg"
+                            alt="The Ultimate Google Ads Training Course"
+                            loading="lazy"
+                    >
+                </div>
+                <div class="card__content">
+                    <span class="card__badge card__badge--development">Development</span>
+                    <h3 class="card__title">Highload Software Architecture</h3>
+                    <div class="card__footer">
+                        <span class="card__price">$600</span>
+                        <span class="card__divider">|</span>
+                        <span class="card__instructor">by Brooklyn Simmons</span>
+                    </div>
+                </div>
+            </article>
+            <article class="card" data-id="8">
+                <div class="card__image-wrapper">
+                    <img
+                            class="card__image"
+                            src="static/images/course_8.jpg"
+                            alt="The Ultimate Google Ads Training Course"
+                            loading="lazy"
+                    >
+                </div>
+                <div class="card__content">
+                    <span class="card__badge card__badge--hr">HR & Recruiting</span>
+                    <h3 class="card__title">Human Resources – Selection and Recruitment</h3>
+                    <div class="card__footer">
+                        <span class="card__price">$150</span>
+                        <span class="card__divider">|</span>
+                        <span class="card__instructor">by Kathryn Murphy</span>
+                    </div>
+                </div>
+            </article>
+            <article class="card" data-id="9">
+                <div class="card__image-wrapper">
+                    <img
+                            class="card__image"
+                            src="static/images/course_9.jpg"
+                            alt="The Ultimate Google Ads Training Course"
+                            loading="lazy"
+                    >
+                </div>
+                <div class="card__content">
+                    <span class="card__badge card__badge--design">Design</span>
+                    <h3 class="card__title">User Experience. Human-centered Design</h3>
+                    <div class="card__footer">
+                        <span class="card__price">$240</span>
+                        <span class="card__divider">|</span>
+                        <span class="card__instructor">by Cody Fisher</span>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <div class="load-more">
+        <button class="load-more__btn">
+            <img src="static/images/convert.png" alt="Convert">
+            Load more
+        </button>
+    </div>
+</div>
+
+<script type="module" src="src/js/app.js"></script>
+</body>
+</html>

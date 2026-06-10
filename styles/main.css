@@ -1,0 +1,432 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+@font-face {
+    font-family: Lato-Bold;
+    src: url("../static/fonts/Lato-Bold.ttf");
+}
+
+@font-face {
+    font-family: Lato-ExtraBold;
+    src: url("../static/fonts/Lato-ExtraBold.ttf");
+}
+
+@font-face {
+    font-family: Lato-Regular;
+    src: url("../static/fonts/Lato-Regular.ttf");
+}
+
+body {
+    height: 100%;
+    font-family: 'Lato-Regular', sans-serif;
+}
+
+.container {
+    padding: 0 20px;
+
+    .header {
+        padding: 44px 0;
+        color: #1E212C;
+        text-align: center;
+        position: relative;
+
+        .header__subtitle {
+            max-width: 207px;
+            margin: 0 auto;
+            font-family: 'Lato-Bold', sans-serif;
+            font-size: 16px;
+            line-height: 150%;
+            text-transform: uppercase;
+        }
+
+        .header__title {
+            max-width: 392px;
+            height: 60px;
+            font-family: 'Lato-ExtraBold', sans-serif;
+            font-size: 46px;
+            line-height: 130%;
+            margin: 0 auto;
+            padding-top: 8px;
+        }
+    }
+
+    .dots {
+        position: absolute;
+        top: 45px;
+        right: 0;
+        z-index: -1;
+    }
+
+    .controls {
+        display: flex;
+        padding: 41px 0 30px;
+        justify-content: space-between;
+        max-width: 1230px;
+        margin: 0 auto;
+
+        .filters {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            position: relative;
+
+            .filters__item {
+                display: inline-flex;
+                align-items: center;
+                gap: 4px;
+                border: 1px solid rgba(154, 156, 165, 0);
+                border-radius: 4px;
+                background-color: white;
+                font-family: 'Lato-Bold', sans-serif;
+                font-size: 16px;
+                text-align: center;
+                color: rgba(154, 156, 165, 1);
+                padding: 10px 20px;
+                min-width: 77px;
+                min-height: 46px;
+                cursor: pointer;
+            }
+
+            .filters__count {
+                font-size: 10px;
+                margin-left: 4px;
+                opacity: 0.6;
+            }
+
+            .filters__item--active,
+            .filters__item:hover {
+                color: rgba(255, 63, 58, 1);
+                border: 1px solid rgba(255, 63, 58, 1);
+            }
+
+            .filters__item:hover {
+                color: rgb(0, 0, 0);
+                border: 1px solid rgb(0, 0, 0);
+            }
+        }
+
+        .search {
+            border: 1px solid rgba(215, 218, 221, 1);
+            border-radius: 4px;
+            width: 315px;
+            height: 44px;
+            text-align: center;
+
+            display: flex;
+            align-items: center;
+
+            input {
+                flex: 1;
+                border: none;
+                outline: none;
+                font-family: 'Lato-Regular', sans-serif;
+                font-size: 14px;
+                padding: 11px 16px 12px;
+
+                &::placeholder {
+                    color: rgba(154, 156, 165, 1);
+                }
+            }
+
+            img {
+                width: 16px;
+                height: 16px;
+                opacity: 0.5;
+                padding: 11px 16px 12px;
+            }
+        }
+
+    }
+
+    .courses {
+        position: relative;
+    }
+
+    .shapes {
+        position: absolute;
+        top: 360px;
+    }
+
+    .shapes__2 {
+        position: absolute;
+        top: 810px;
+        right: 10px;
+    }
+
+    .container__courses {
+        display: grid;
+        grid-template-columns: repeat(3, 390px);
+        gap: 30px;
+        justify-content: center;
+        margin: 0 auto;
+
+        .card {
+            max-width: 390px;
+            min-height: 438px;
+            border: 1px solid #E5E8ED;
+            box-sizing: border-box;
+            box-shadow: 0 80px 80px -20px rgba(154, 156, 165, 0.08),
+            0 30px 24px -10px rgba(154, 156, 165, 0.05),
+            0 12px 10px -6px rgba(154, 156, 165, 0.04),
+            0 4px 4px -4px rgba(30, 33, 44, 0.03);
+            border-radius: 4px;
+
+            &:hover {
+                border-color: rgba(248, 152, 40, 1);
+                transform: translateY(-2px);
+                box-shadow: 0 4px 12px rgba(248, 152, 40, 1);
+            }
+
+            .card__image-wrapper {
+                height: 240px;
+                overflow: hidden;
+                border-radius: 4px 4px 0 0;
+
+                .card__image {
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                    object-position: center top;
+                }
+            }
+
+            .card__content {
+                padding: 24px;
+
+                .card__badge {
+                    font-size: 14px;
+                    color: #FFFFFF;
+                    padding: 1px 8px;
+                    border: 1px solid;
+                    border-radius: 4px;
+                }
+
+                .card__badge--marketing {
+                    background-color: rgba(3, 206, 164, 1);
+                }
+
+                .card__badge--management {
+                    background-color: rgba(90, 135, 252, 1);
+                }
+
+                .card__badge--hr {
+                    background-color: rgba(248, 152, 40, 1);
+                }
+
+                .card__badge--design {
+                    background-color: rgba(245, 47, 110, 1);
+                }
+
+                .card__badge--development {
+                    background-color: rgba(119, 114, 241, 1);
+                }
+
+                .card__title {
+                    max-width: 342px;
+                    min-height: 60px;
+                    font-family: 'Lato-Bold', sans-serif;
+                    font-size: 20px;
+                    line-height: 150%;
+                    color: #1E212C;
+                    margin: 20px 0;
+                }
+
+                .card__price {
+                    font-family: 'Lato-Bold', sans-serif;
+                    font-size: 18px;
+                    color: #FF4242;
+                }
+
+                .card__divider {
+                    color: rgba(120, 122, 128, 1);
+                    margin: 0 8px;
+                }
+
+                .card__instructor {
+                    font-family: 'Lato-Regular', sans-serif;
+                    font-size: 18px;
+                    color: #787A80;
+                }
+            }
+        }
+    }
+
+    .load-more {
+        display: flex;
+        justify-content: center;
+        padding: 80px 0;
+
+        .load-more__btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            padding: 12px 0;
+            font-family: 'Lato-Bold', sans-serif;
+            font-size: 16px;
+            line-height: 160%;
+            color: #424551;
+            background: #FFFFFF;
+            border: 1px solid #FFFFFF;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            height: 26px;
+            min-width: 116px;
+
+            &:hover {
+                border-color: #424551;
+                color: rgb(0, 0, 0);
+                transform: translateY(-2px);
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.75);
+            }
+        }
+    }
+
+
+    @media (max-width: 1280px) {
+        .container__courses {
+            grid-template-columns: repeat(2, 1fr);
+
+            .card {
+                max-width: 100%;
+            }
+        }
+    }
+
+    @media (max-width: 1024px) {
+        .controls {
+            flex-direction: column;
+            align-items: stretch;
+            gap: 20px;
+        }
+
+        .filters {
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .search {
+            width: 100%;
+            max-width: 100%;
+            margin: 0 auto;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .controls {
+            flex-direction: column;
+            align-items: stretch;
+            gap: 20px;
+
+            .filters {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 10px;
+                overflow-x: visible;
+
+                &::-webkit-scrollbar {
+                    display: none;
+                }
+
+                .filters__item {
+                    white-space: nowrap;
+                    flex-shrink: 0;
+                }
+            }
+
+            .search {
+                width: 100%;
+                max-width: 100%;
+                margin: 0 auto;
+            }
+        }
+
+        .container__courses {
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+
+        .shapes, .shapes__2, .dots {
+            display: none;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .header {
+            padding: 24px 0;
+
+            .header__title {
+                font-size: 32px;
+                height: auto;
+            }
+        }
+
+        .card__content {
+            padding: 24px !important;
+
+            .card__title {
+                width: 100%;
+                font-size: 18px;
+
+            }
+        }
+
+
+        .container .card {
+            height: auto;
+            min-height: 438px;
+        }
+
+        .container .card__content {
+            padding: 16px !important;
+
+            .card__badge {
+                font-size: 12px;
+                padding: 4px 8px;
+            }
+
+            .card__title {
+                width: 100%;
+                height: auto;
+                min-height: auto;
+                font-size: 16px;
+                line-height: 1.4;
+                margin: 12px 0;
+                word-wrap: break-word;
+                overflow-wrap: break-word;
+            }
+
+            .card__footer {
+                display: flex;
+                flex-wrap: wrap;
+                align-items: center;
+                gap: 4px;
+            }
+
+            .card__price {
+                font-size: 16px;
+            }
+
+            .card__divider {
+                margin: 0 4px;
+            }
+
+            .card__instructor {
+                font-size: 14px;
+                line-height: 1.4;
+            }
+        }
+
+        .container .card__image-wrapper {
+            height: 200px;
+        }
+
+    }
+}
+
+
+
+
+
